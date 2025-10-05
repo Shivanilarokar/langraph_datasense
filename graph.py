@@ -38,4 +38,4 @@ Ensure the user stories are specific, actionable, and aligned with the given req
 
 
 
-prompt =PromptTemplate(input_variables=
+prompt =PromptTemplate(input_variables=["PRD","Previous_generated_stories","Feedback_from_generated_stories"], template=prompt) 
